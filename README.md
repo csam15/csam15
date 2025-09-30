@@ -1,4 +1,4 @@
-# Hi, I'm Craig 👋  
+# Hi, I'm Craig 
 
 💻 Full Stack Developer passionate about software engineering/full stack development <br/>
 🌍 Based in NYC | Open to opportunities <br/>
