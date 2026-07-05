@@ -1,11 +1,11 @@
 # Hi, I'm Craig 
 
-💻 Full Stack Developer passionate about software engineering/full stack development <br/>
-🌍 Based in NYC | Open to opportunities <br/>
+💻 IT Manager | Low Voltage Systems Lead at Briggs Service <br/>
+🌍 NYC <br/>
  
 ## 📫 Connect with Me 
 - [LinkedIn](https://www.linkedin.com/in/craig-sampson15/)
-- Email: craigsampson15@gmail.com  
+- Email: csampson@briggsservice.com  
 
 
 <!---
