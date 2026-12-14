@@ -1,6 +1,6 @@
 # Hi, I'm Craig 
 
-💻 IT Manager | Low Voltage Systems Lead at Briggs Service <br/>
+💻 Low Voltage Systems Lead at [Briggs Service](https://briggsservice.com/low-voltage) <br/>
 🌍 NYC <br/>
  
 ## 📫 Connect with Me 
